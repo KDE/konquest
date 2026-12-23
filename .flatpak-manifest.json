@@ -30,7 +30,8 @@
             "modules": [
                 {
                     "config-opts": [
-                        "-DENABLE_TESTING=OFF"
+                        "-DENABLE_TESTING=OFF",
+                        "-DCMAKE_CXX_STANDARD=23"
                     ],
                     "name": "openal",
                     "buildsystem": "cmake-ninja",
