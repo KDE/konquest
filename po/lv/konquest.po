@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konquest\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-17 01:02+0000\n"
-"PO-Revision-Date: 2024-05-25 18:50+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -173,7 +174,7 @@ msgstr "Kopējā ražošana"
 #: dialogs/newGameDialog.ui:248
 #, kde-format
 msgid "Production after capture"
-msgstr "Ražošana pēc sagūstīšanas"
+msgstr "Ražošana pēc ieņemšanas"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: dialogs/newGameDialog.ui:258
@@ -259,12 +260,12 @@ msgstr "Pastāvīgais rīkojums"
 #: gameview.cc:290
 #, kde-format
 msgid "%1: Select source planet…"
-msgstr "%1: norādiet avota planētu..."
+msgstr "%1: norādiet avota planētu…"
 
 #: gameview.cc:307
 #, kde-format
 msgid "%1: Select destination planet…"
-msgstr "%1: norādiet mērķa planētu..."
+msgstr "%1: norādiet galamērķa planētu…"
 
 #: gameview.cc:318
 #, kde-format
@@ -335,7 +336,7 @@ msgstr "Galaktiskās stratēģijas spēle"
 #: Konquest.cc:33
 #, kde-format
 msgid "Copyright (c) 1999-2013, Developers"
-msgstr "Autortiesības (c) 1999—2013, izstrādātāji"
+msgstr "Autortiesības (c) 1999–2013, izstrādātāji"
 
 #: Konquest.cc:37
 #, kde-format
@@ -350,7 +351,7 @@ msgstr "Stephan Zehetner"
 #: Konquest.cc:38
 #, kde-format
 msgid "Computer/AI Player"
-msgstr "Computer/AI Player"
+msgstr "Datora/MI spēlētājs"
 
 #: Konquest.cc:39
 #, kde-format
@@ -425,7 +426,7 @@ msgstr "Galaktikas iekarošana"
 #, kde-format
 msgctxt "@action"
 msgid "&Measure Distance…"
-msgstr "&Mērīt attālumu..."
+msgstr "&Mērīt attālumu…"
 
 #: mainwin.cc:80
 #, kde-format
@@ -544,8 +545,8 @@ msgid ""
 "Ships\n"
 "Built"
 msgstr ""
-"Kuģu\n"
-"uzbūvēts"
+"Uzbūvētie\n"
+"kuģi"
 
 #: view/standingswidget.cpp:153
 #, kde-format
@@ -554,8 +555,8 @@ msgid ""
 "Planets\n"
 "Conquered"
 msgstr ""
-"Planētu\n"
-"iekarots"
+"Iekarotās\n"
+"planētas"
 
 #: view/standingswidget.cpp:154
 #, kde-format
@@ -564,8 +565,8 @@ msgid ""
 "Fleets\n"
 "Launched"
 msgstr ""
-"Flotu\n"
-"palaists"
+"Palaistās\n"
+"flotes"
 
 #: view/standingswidget.cpp:155
 #, kde-format
@@ -574,8 +575,8 @@ msgid ""
 "Fleets\n"
 "Destroyed"
 msgstr ""
-"Flotu\n"
-"iznīcināts"
+"Iznīcinātās\n"
+"flotes"
 
 #: view/standingswidget.cpp:156
 #, kde-format
@@ -584,8 +585,8 @@ msgid ""
 "Ships\n"
 "Destroyed"
 msgstr ""
-"Kuģu\n"
-"iznīcināts"
+"Iznīcinātie\n"
+"kuģi"
 
 #: view/standingswidget.cpp:157
 #, kde-format
